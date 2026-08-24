@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\mouse_handling.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\mouse_handling.dir/objects.a @CMakeFiles\mouse_handling.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\mouse_handling.dir/objects.a -Wl,--no-whole-archive -o mouse_handling.exe -Wl,--out-implib,libmouse_handling.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\mouse_handling.dir\linkLibs.rsp

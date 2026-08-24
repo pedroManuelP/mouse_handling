@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/chamo/Documentos_2/Projetos C++/mouse_handling/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/mouse_handling.dir/includes_CXX.rsp -g -o CMakeFiles\\mouse_handling.dir\\mouse_handling.cpp.obj -c \"C:\\Users\\chamo\\Documentos_2\\Projetos C++\\mouse_handling\\mouse_handling.cpp\"",
+  "file": "C:/Users/chamo/Documentos_2/Projetos C++/mouse_handling/mouse_handling.cpp",
+  "output": "CMakeFiles/mouse_handling.dir/mouse_handling.cpp.obj"
+}
+]

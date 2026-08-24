@@ -1,0 +1,3 @@
+C:/Users/chamo/Documentos_2/Projetos C++/mouse_handling/build/CMakeFiles/mouse_handling.dir
+C:/Users/chamo/Documentos_2/Projetos C++/mouse_handling/build/CMakeFiles/edit_cache.dir
+C:/Users/chamo/Documentos_2/Projetos C++/mouse_handling/build/CMakeFiles/rebuild_cache.dir
